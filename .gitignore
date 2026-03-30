@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.local
+*.js
+*.d.ts
+*.map
+dist/
+.DS_Store
+Thumbs.db

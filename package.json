@@ -1,0 +1,28 @@
+{
+  "name": "registry-api-examples",
+  "version": "1.0.0",
+  "description": "Production-quality code examples for querying official government business registry APIs worldwide",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "business-registry",
+    "company-search",
+    "government-api",
+    "krs",
+    "companies-house",
+    "sirene",
+    "ares",
+    "edgar",
+    "vies",
+    "brreg"
+  ],
+  "author": "B2Trust Infrastructure <hello@b2trust.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}
